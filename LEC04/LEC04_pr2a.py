@@ -5,3 +5,4 @@ while num < 20 :
     num = num + 2
 
 print("last num: ", num)
+

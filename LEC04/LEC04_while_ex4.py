@@ -6,3 +6,4 @@ while y > 1 :
 #    y = int(y / 2)
 
 print("last y= ", y)
+

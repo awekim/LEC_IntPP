@@ -8,3 +8,4 @@ while i < j :
     
 print("i= ", i)
 print("n= ", n, "*"*n)
+
