@@ -1,18 +1,15 @@
-name = input("Insert name: ")
-nameList = [] 
+msg = input("Write down a sentence: ") 
+msgList = msg.split()
+print("List: ", msgList)
 
-for ch in name :
-   nameList.append(ch)
-print(nameList)
+Remove_Word = input("Insert a letter you want to remove: ")
+msgList.remove(Remove_Word)
+print("List: ", msgList)
 
-chDel = input("Insert letter to delete: ")
-count = 0
+Add_Word = input("Insert a letter you want to add: ")
+msgList.append(Add_Word)
+print("List: ", msgList)
 
-for ch in nameList :
-  if ch == chDel :
-     count = count + 1
-for i in range(count) :
-  nameList.remove(chDel)
-
-print(nameList)
-
+delimiter = " "
+Str = delimiter.join(msgList)
+print("String: ", Str)
