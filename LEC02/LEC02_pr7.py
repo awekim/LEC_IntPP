@@ -1,4 +1,3 @@
-weight = float(input("Weight(kg): "))
-height = float(input("Height(m): "))
-bmi = weight / (height * height)
-print("BMI is", bmi), print("Overweight?", bmi > 25)
+year = int(input("Year: "))
+print((year % 4 == 0 and year % 100 != 0) or year % 400 == 0) 
+

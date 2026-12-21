@@ -1,6 +1,3 @@
-number = int(input("Favourite number: "))
-color = input("Favourite color: ")
-season = input("Favourite season: ")
+sec = int(input("Enter seconds: ")) 
+print(sec // 3600, "hours", sec % 3600 // 60, "minutes", sec % 60, "seconds")
 
-cs = color + season
-print(number*cs)

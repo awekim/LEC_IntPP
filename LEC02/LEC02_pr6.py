@@ -1,2 +1,5 @@
-sec = int(input("Enter seconds: ")) 
-print(sec // 3600, "hours", sec % 3600 // 60, "minutes", sec % 60, "seconds")
+weight = float(input("Weight(kg): "))
+height = float(input("Height(m): "))
+bmi = weight / (height * height)
+print("BMI is", bmi), print("Overweight?", bmi > 25)
+
