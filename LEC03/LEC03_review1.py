@@ -9,3 +9,4 @@ math=float(math)
 
 avg = (sci + eng + math) / 3
 print("Your average grade of three courses are ", avg) 
+

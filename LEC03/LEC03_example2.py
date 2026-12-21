@@ -7,5 +7,5 @@ if x > y:
     print("*"*25)
 else:
     print("*"*25)
-    print("x is less than y.")
+    print("x not greater than y.")
     print("*"*25)
