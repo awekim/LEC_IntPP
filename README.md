@@ -8,7 +8,7 @@ Remote repository for Introduction to Python Programming
 - LEC 03. Conditional Statement
 - LEC 04. Iterative Statement (While)
 - LEC 05. Iterative Statement (If)
-- LEC 06. String & String
+- LEC 06. String & List
 - Midterm
 - LEC 07. Function & Module
 - LEC 08. Object Oriented Programming
